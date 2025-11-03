@@ -219,6 +219,8 @@ if (isset($_POST['submit'])) {
         <a href="#" style="text-decoration:none;color:inherit">Forgot password?</a>
       </div>
 
+      <h1>The Dashboard is locked</h1>
+
     </form>
   </main>
 
